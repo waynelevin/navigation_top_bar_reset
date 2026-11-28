@@ -1,0 +1,7 @@
+name: 'Navigation Top Bar Reset'
+type: module
+description: 'Removes the Navigation top bar and restores the standard page tabs, keeping the Navigation sidebar.'
+package: Custom
+core_version_requirement: ^11.2 || ^12
+dependencies:
+  - drupal:navigation
