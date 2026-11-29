@@ -15,11 +15,32 @@ bar).
 
 Drupal 11.2 or later, or Drupal 12, with the Navigation module.
 
-## Install
+## Install with Composer
+
+The module isn't on Drupal.org, so add its GitHub repository to the site
+first, then require it:
+
+```
+composer config repositories.navigation_top_bar_reset vcs https://github.com/waynelevin/navigation_top_bar_reset
+composer require waynelevin/navigation_top_bar_reset:^1.0
+drush en navigation_top_bar_reset -y
+drush cr
+```
+
+On DDEV, put `ddev` in front of each command, eg
+`ddev composer require waynelevin/navigation_top_bar_reset:^1.0`.
+
+It installs into `web/modules/custom/navigation_top_bar_reset` (package type
+`drupal-custom-module`). Commit `composer.json` and `composer.lock`, then
+deploy as usual; a deployment that runs `composer install` fetches it.
+
+To update to a newer release: `composer update waynelevin/navigation_top_bar_reset`.
+
+## Install by hand
 
 1. Copy the `navigation_top_bar_reset` folder to `web/modules/custom/`.
-2. Enable it: `ddev drush en navigation_top_bar_reset`, or Extend in the admin.
-3. Clear caches: `ddev drush cr`.
+2. Enable it: `drush en navigation_top_bar_reset`, or Extend in the admin.
+3. Clear caches: `drush cr`.
 
 Make sure the theme shows the **Primary tabs** block (Structure → Block
 layout); front-end themes such as Olivero do by default.

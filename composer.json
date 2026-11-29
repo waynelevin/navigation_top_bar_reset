@@ -1,0 +1,10 @@
+{
+    "name": "waynelevin/navigation_top_bar_reset",
+    "description": "Drupal 11/12 module: removes the Navigation top bar and restores the standard page tabs, keeping the sidebar.",
+    "type": "drupal-custom-module",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/waynelevin/navigation_top_bar_reset",
+    "require": {
+        "drupal/core": "^11.2 || ^12"
+    }
+}
